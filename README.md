@@ -1,6 +1,6 @@
-# CodeNova AI/ML Internship — Batch 02
+# CodeNova AI/ML Project — Batch 02
 
-A collection of Artificial Intelligence and Machine Learning projects completed as part of the CodeNova Internship Program — Batch 02.
+A collection of Artificial Intelligence and Machine Learning projects completed as part of the CodeNova Program — Batch 02.
 
 ## About This Repository
 
